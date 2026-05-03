@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ✅ SEO Meta Tags -->
+  <title>General Store in Muzaffarnagar | Groceries, Snacks & Daily Essentials Since 1999</title>
+  <meta name="description" content="Trusted general store in Muzaffarnagar since 1999. Shop groceries, biscuits, snacks, tea, and daily household essentials. Quality products, honest prices — your neighbourhood kirana store." />
+  <meta name="keywords" content="general store Muzaffarnagar, kirana store Muzaffarnagar, grocery shop Muzaffarnagar, daily essentials Muzaffarnagar, best kirana store near me, biscuits snacks tea Muzaffarnagar, household items Muzaffarnagar, grocery store UP" />
+  <meta name="robots" content="index, follow" />
+  <meta name="author" content="General Store Muzaffarnagar" />
+
+  <!-- Open Graph (for WhatsApp/social sharing) -->
+  <meta property="og:title" content="Trusted General Store in Muzaffarnagar Since 1999" />
+  <meta property="og:description" content="Your neighbourhood kirana store for groceries, snacks, tea, biscuits and daily household essentials in Muzaffarnagar." />
+  <meta property="og:type" content="website" />
+
+  <!-- Schema.org Local Business JSON-LD (helps Google rank local shops) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "GroceryStore",
+    "name": "General Store Muzaffarnagar",
+    "description": "Trusted general store in Muzaffarnagar since 1999. Offering groceries, snacks, biscuits, tea, and daily household essentials.",
+    "foundingDate": "1999",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Muzaffarnagar",
+      "addressRegion": "Uttar Pradesh",
+      "addressCountry": "IN"
+    },
+    "openingHours": "Mo-Su 07:00-22:00",
+    "priceRange": "₹"
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Hind:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --saffron: #E8721C;
+      --deep: #1A0A00;
+      --cream: #FDF6EC;
+      --gold: #C9922A;
+      --leaf: #3D6B35;
+      --warm-white: #FFFAF4;
+      --muted: #8B6F5E;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Hind', sans-serif;
+      background: var(--warm-white);
+      color: var(--deep);
+      overflow-x: hidden;
+    }
+
+    /* ─── NAV ─── */
+    nav {
+      position: fixed; top: 0; width: 100%; z-index: 999;
+      background: var(--deep);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 14px 6vw;
+    }
+    .nav-logo { font-family: 'Playfair Display', serif; color: var(--saffron); font-size: 1.25rem; letter-spacing: 0.5px; }
+    .nav-links { display: flex; gap: 28px; }
+    .nav-links a { color: #D4C3B4; text-decoration: none; font-size: 0.9rem; font-weight: 500; letter-spacing: 0.3px; transition: color 0.2s; }
+    .nav-links a:hover { color: var(--saffron); }
+
+    /* ─── HERO ─── */
+    #hero {
+      min-height: 100vh;
+      background: var(--deep);
+      display: flex; align-items: center;
+      position: relative; overflow: hidden;
+      padding: 120px 6vw 80px;
+    }
+    .hero-pattern {
+      position: absolute; inset: 0;
+      background-image: radial-gradient(circle at 20% 50%, rgba(232,114,28,0.12) 0%, transparent 50%),
+                        radial-gradient(circle at 80% 20%, rgba(201,146,42,0.08) 0%, transparent 40%);
+    }
+    .hero-grid {
+      position: absolute; inset: 0; opacity: 0.04;
+      background-image: repeating-linear-gradient(0deg, #fff 0, #fff 1px, transparent 1px, transparent 60px),
+                        repeating-linear-gradient(90deg, #fff 0, #fff 1px, transparent 1px, transparent 60px);
+    }
+    .hero-content { position: relative; max-width: 700px; }
+    .hero-badge {
+      display: inline-block;
+      background: rgba(232,114,28,0.15);
+      border: 1px solid rgba(232,114,28,0.4);
+      color: var(--saffron);
+      font-size: 0.78rem; font-weight: 600;
+      letter-spacing: 2px; text-transform: uppercase;
+      padding: 6px 16px; border-radius: 20px;
+      margin-bottom: 28px;
+      animation: fadeUp 0.6s ease both;
+    }
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.8rem, 6vw, 5rem);
+      line-height: 1.1;
+      color: var(--cream);
+      margin-bottom: 20px;
+      animation: fadeUp 0.7s 0.1s ease both;
+    }
+    .hero-title span { color: var(--saffron); }
+    .hero-sub {
+      font-size: 1.1rem; color: #A89080; line-height: 1.7;
+      margin-bottom: 40px;
+      animation: fadeUp 0.7s 0.2s ease both;
+    }
+    .hero-cta {
+      display: inline-flex; gap: 16px; flex-wrap: wrap;
+      animation: fadeUp 0.7s 0.3s ease both;
+    }
+    .btn-primary {
+      background: var(--saffron); color: #fff;
+      padding: 14px 32px; border-radius: 4px;
+      text-decoration: none; font-weight: 600; font-size: 0.95rem;
+      transition: background 0.2s, transform 0.2s;
+    }
+    .btn-primary:hover { background: #cf6418; transform: translateY(-2px); }
+    .btn-outline {
+      border: 1.5px solid rgba(255,255,255,0.2); color: #ccc;
+      padding: 14px 32px; border-radius: 4px;
+      text-decoration: none; font-weight: 500; font-size: 0.95rem;
+      transition: border-color 0.2s, color 0.2s;
+    }
+    .btn-outline:hover { border-color: var(--saffron); color: var(--saffron); }
+    .hero-since {
+      position: absolute; right: 6vw; bottom: 60px;
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(6rem, 14vw, 11rem);
+      color: rgba(255,255,255,0.03);
+      line-height: 1; user-select: none;
+      animation: fadeUp 1s 0.5s ease both;
+    }
+
+    /* ─── STATS BAR ─── */
+    .stats-bar {
+      background: var(--saffron);
+      display: flex; justify-content: center; gap: 0; flex-wrap: wrap;
+    }
+    .stat {
+      padding: 22px 48px; text-align: center; color: #fff;
+      border-right: 1px solid rgba(255,255,255,0.2);
+    }
+    .stat:last-child { border-right: none; }
+    .stat-num { font-family: 'Playfair Display', serif; font-size: 2rem; font-weight: 900; display: block; }
+    .stat-lbl { font-size: 0.82rem; opacity: 0.85; letter-spacing: 0.5px; }
+
+    /* ─── SECTIONS ─── */
+    section { padding: 90px 6vw; }
+    .section-tag {
+      font-size: 0.75rem; font-weight: 600; letter-spacing: 2.5px;
+      text-transform: uppercase; color: var(--saffron);
+      margin-bottom: 12px;
+    }
+    .section-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2rem, 4vw, 3rem);
+      line-height: 1.2; margin-bottom: 20px;
+    }
+    .section-sub { color: var(--muted); font-size: 1.05rem; line-height: 1.75; max-width: 600px; }
+
+    /* ─── ABOUT ─── */
+    #about { background: var(--cream); }
+    .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 70px; align-items: center; }
+    .about-visual {
+      background: var(--deep);
+      border-radius: 8px; height: 380px;
+      display: flex; align-items: center; justify-content: center;
+      position: relative; overflow: hidden;
+    }
+    .store-icon { font-size: 5rem; }
+    .about-deco {
+      position: absolute; bottom: 0; left: 0; right: 0; height: 6px;
+      background: linear-gradient(90deg, var(--saffron), var(--gold));
+    }
+    .about-year {
+      position: absolute; top: 24px; right: 24px;
+      font-family: 'Playfair Display', serif;
+      font-size: 4rem; color: rgba(255,255,255,0.06); line-height: 1;
+    }
+    .about-points { margin-top: 28px; display: flex; flex-direction: column; gap: 16px; }
+    .about-point { display: flex; gap: 14px; align-items: flex-start; }
+    .point-dot { width: 8px; height: 8px; background: var(--saffron); border-radius: 50%; margin-top: 7px; flex-shrink: 0; }
+    .point-text { font-size: 0.98rem; color: #4A3728; line-height: 1.6; }
+
+    /* ─── PRODUCTS ─── */
+    #products { background: var(--warm-white); }
+    .products-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 50px; flex-wrap: wrap; gap: 20px; }
+    .product-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 20px; }
+    .product-card {
+      background: #fff;
+      border: 1px solid #EDE3D8;
+      border-radius: 8px; padding: 32px 20px 24px;
+      text-align: center;
+      transition: transform 0.25s, box-shadow 0.25s, border-color 0.25s;
+      cursor: default;
+    }
+    .product-card:hover { transform: translateY(-6px); box-shadow: 0 12px 36px rgba(0,0,0,0.08); border-color: var(--saffron); }
+    .product-icon { font-size: 2.6rem; margin-bottom: 14px; display: block; }
+    .product-name { font-family: 'Playfair Display', serif; font-size: 1.1rem; margin-bottom: 8px; }
+    .product-desc { font-size: 0.84rem; color: var(--muted); line-height: 1.55; }
+
+    /* ─── WHY US ─── */
+    #why { background: var(--deep); color: var(--cream); }
+    #why .section-title { color: var(--cream); }
+    #why .section-sub { color: #A89080; }
+    .why-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 28px; margin-top: 50px; }
+    .why-card {
+      border: 1px solid rgba(255,255,255,0.08);
+      border-radius: 8px; padding: 32px 24px;
+      transition: border-color 0.25s, background 0.25s;
+    }
+    .why-card:hover { border-color: var(--saffron); background: rgba(232,114,28,0.05); }
+    .why-icon { font-size: 2rem; margin-bottom: 16px; display: block; }
+    .why-title { font-family: 'Playfair Display', serif; font-size: 1.15rem; margin-bottom: 10px; color: var(--cream); }
+    .why-text { font-size: 0.9rem; color: #A89080; line-height: 1.65; }
+
+    /* ─── BLOG ─── */
+    #blog { background: var(--cream); }
+    .blog-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px; margin-top: 50px; }
+    .blog-card {
+      background: #fff; border-radius: 8px; overflow: hidden;
+      border: 1px solid #EDE3D8;
+      transition: transform 0.25s, box-shadow 0.25s;
+    }
+    .blog-card:hover { transform: translateY(-5px); box-shadow: 0 16px 40px rgba(0,0,0,0.09); }
+    .blog-thumb {
+      height: 160px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 3.5rem;
+    }
+    .blog-body { padding: 24px; }
+    .blog-tag {
+      font-size: 0.7rem; font-weight: 700; letter-spacing: 2px; text-transform: uppercase;
+      color: var(--saffron); margin-bottom: 10px;
+    }
+    .blog-title { font-family: 'Playfair Display', serif; font-size: 1.15rem; line-height: 1.4; margin-bottom: 12px; }
+    .blog-excerpt { font-size: 0.87rem; color: var(--muted); line-height: 1.65; margin-bottom: 16px; }
+    .blog-read { font-size: 0.82rem; font-weight: 600; color: var(--saffron); text-decoration: none; }
+
+    /* ─── FULL BLOG POSTS ─── */
+    .blog-post-section {
+      background: #fff;
+      padding: 60px 6vw;
+      border-top: 3px solid var(--saffron);
+      display: none;
+    }
+    .blog-post-section.active { display: block; }
+    .blog-post-title { font-family: 'Playfair Display', serif; font-size: 2.2rem; margin-bottom: 12px; }
+    .blog-post-meta { font-size: 0.82rem; color: var(--muted); margin-bottom: 32px; }
+    .blog-post-body { max-width: 740px; font-size: 1rem; line-height: 1.85; color: #3A2A1E; }
+    .blog-post-body h2 { font-family: 'Playfair Display', serif; font-size: 1.5rem; margin: 36px 0 14px; color: var(--deep); }
+    .blog-post-body h3 { font-size: 1.1rem; font-weight: 600; margin: 24px 0 10px; color: var(--saffron); }
+    .blog-post-body p { margin-bottom: 18px; }
+    .blog-post-body ul { margin: 0 0 18px 20px; }
+    .blog-post-body ul li { margin-bottom: 8px; }
+    .blog-post-body strong { color: var(--deep); }
+    .close-post {
+      display: inline-block; margin-bottom: 28px;
+      font-size: 0.85rem; color: var(--saffron); cursor: pointer; font-weight: 600;
+    }
+    .close-post:hover { text-decoration: underline; }
+
+    /* ─── CONTACT ─── */
+    #contact { background: var(--warm-white); }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: start; }
+    .contact-item { display: flex; gap: 18px; align-items: flex-start; margin-bottom: 28px; }
+    .contact-ico { font-size: 1.5rem; flex-shrink: 0; }
+    .contact-label { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1.5px; color: var(--muted); margin-bottom: 4px; }
+    .contact-val { font-size: 1rem; font-weight: 500; color: var(--deep); }
+    .contact-form { background: var(--cream); border-radius: 8px; padding: 36px; border: 1px solid #EDE3D8; }
+    .contact-form h3 { font-family: 'Playfair Display', serif; font-size: 1.4rem; margin-bottom: 24px; }
+    .form-group { margin-bottom: 18px; }
+    .form-group label { font-size: 0.82rem; font-weight: 600; display: block; margin-bottom: 6px; color: var(--muted); letter-spacing: 0.5px; }
+    .form-group input, .form-group textarea {
+      width: 100%; padding: 11px 14px;
+      border: 1.5px solid #DDD0C4; border-radius: 4px;
+      font-family: 'Hind', sans-serif; font-size: 0.95rem;
+      background: #fff; color: var(--deep);
+      transition: border-color 0.2s;
+    }
+    .form-group input:focus, .form-group textarea:focus { outline: none; border-color: var(--saffron); }
+    .form-group textarea { height: 110px; resize: vertical; }
+    .form-submit {
+      width: 100%; background: var(--saffron); color: #fff;
+      border: none; border-radius: 4px; padding: 14px;
+      font-size: 0.95rem; font-weight: 600; cursor: pointer;
+      font-family: 'Hind', sans-serif;
+      transition: background 0.2s;
+    }
+    .form-submit:hover { background: #cf6418; }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--deep);
+      padding: 50px 6vw 30px;
+      color: #7A6055;
+    }
+    .footer-top { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 40px; margin-bottom: 40px; }
+    .footer-brand .nav-logo { font-size: 1.4rem; display: block; margin-bottom: 12px; }
+    .footer-brand p { font-size: 0.88rem; line-height: 1.7; max-width: 280px; }
+    .footer-links h4 { color: var(--cream); font-size: 0.88rem; letter-spacing: 1px; text-transform: uppercase; margin-bottom: 16px; }
+    .footer-links ul { list-style: none; }
+    .footer-links ul li { margin-bottom: 10px; }
+    .footer-links ul li a { color: #7A6055; text-decoration: none; font-size: 0.9rem; transition: color 0.2s; }
+    .footer-links ul li a:hover { color: var(--saffron); }
+    .footer-bottom { border-top: 1px solid rgba(255,255,255,0.06); padding-top: 24px; font-size: 0.82rem; text-align: center; }
+
+    /* ─── ANIMATIONS ─── */
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    .reveal { opacity: 0; transform: translateY(30px); transition: opacity 0.7s ease, transform 0.7s ease; }
+    .reveal.visible { opacity: 1; transform: none; }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 768px) {
+      .about-grid, .contact-grid { grid-template-columns: 1fr; }
+      .hero-since { display: none; }
+      .stat { padding: 18px 24px; }
+      nav { padding: 12px 4vw; }
+      .nav-links { gap: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <span class="nav-logo">🛒 General Store</span>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#products">Products</a>
+    <a href="#blog">Blog</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-pattern"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">📍 Muzaffarnagar, Uttar Pradesh</div>
+    <h1 class="hero-title">
+      Your Trusted<br>
+      <span>General Store</span><br>
+      in Muzaffarnagar
+    </h1>
+    <p class="hero-sub">
+      Groceries, snacks, biscuits, tea & daily household essentials — all under one roof. Serving Muzaffarnagar families with quality and trust since 1999.
+    </p>
+    <div class="hero-cta">
+      <a href="#products" class="btn-primary">See What We Offer</a>
+      <a href="#contact" class="btn-outline">Find Us</a>
+    </div>
+  </div>
+  <div class="hero-since">1999</div>
+</section>
+
+<!-- STATS -->
+<div class="stats-bar">
+  <div class="stat"><span class="stat-num">25+</span><span class="stat-lbl">Years of Trust</span></div>
+  <div class="stat"><span class="stat-num">1000+</span><span class="stat-lbl">Happy Customers</span></div>
+  <div class="stat"><span class="stat-num">500+</span><span class="stat-lbl">Products Available</span></div>
+  <div class="stat"><span class="stat-num">1999</span><span class="stat-lbl">Established Since</span></div>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="about-grid">
+    <div class="about-visual reveal">
+      <span class="store-icon">🏪</span>
+      <div class="about-deco"></div>
+      <div class="about-year">1999</div>
+    </div>
+    <div class="reveal">
+      <p class="section-tag">Our Story</p>
+      <h2 class="section-title">A Muzaffarnagar Institution Since 1999</h2>
+      <p class="section-sub">
+        What started in 1999 as a neighbourhood kirana store has grown into one of Muzaffarnagar's most trusted general stores. For over 25 years, we have been the go-to shop for families across the city.
+      </p>
+      <div class="about-points">
+        <div class="about-point"><div class="point-dot"></div><p class="point-text">Established in 1999 — over 25 years of serving Muzaffarnagar with quality products</p></div>
+        <div class="about-point"><div class="point-dot"></div><p class="point-text">Built on honest prices, genuine products, and zero compromise on quality</p></div>
+        <div class="about-point"><div class="point-dot"></div><p class="point-text">A family-run kirana store with deep roots in the local community</p></div>
+        <div class="about-point"><div class="point-dot"></div><p class="point-text">Your one-stop shop for groceries, household essentials and daily needs in Muzaffarnagar</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section id="products">
+  <div class="products-header reveal">
+    <div>
+      <p class="section-tag">What We Offer</p>
+      <h2 class="section-title">Daily Essentials,<br>All in One Place</h2>
+    </div>
+    <p style="color:var(--muted); max-width:320px; font-size:0.95rem; line-height:1.7;">From morning chai to kitchen staples — everything your household needs, available at our general store in Muzaffarnagar.</p>
+  </div>
+  <div class="product-grid">
+    <div class="product-card reveal"><span class="product-icon">🌾</span><div class="product-name">Groceries & Atta</div><p class="product-desc">Atta, rice, dal, pulses — all leading brands and local staples at honest prices.</p></div>
+    <div class="product-card reveal"><span class="product-icon">🍪</span><div class="product-name">Biscuits & Snacks</div><p class="product-desc">Parle-G, Britannia, local namkeen — your evening snack sorted.</p></div>
+    <div class="product-card reveal"><span class="product-icon">🍵</span><div class="product-name">Tea & Beverages</div><p class="product-desc">Tata Tea, Brooke Bond, Bru coffee and more — your daily chai essentials.</p></div>
+    <div class="product-card reveal"><span class="product-icon">🧴</span><div class="product-name">Household Essentials</div><p class="product-desc">Soaps, detergents, oils, cleaning supplies — everything for your home.</p></div>
+    <div class="product-card reveal"><span class="product-icon">🧂</span><div class="product-name">Spices & Masalas</div><p class="product-desc">Fresh spices and branded masalas to make every meal flavorful.</p></div>
+    <div class="product-card reveal"><span class="product-icon">🥛</span><div class="product-name">Dairy & Packaged Foods</div><p class="product-desc">Milk, ghee, butter, packed juices and instant noodles in stock daily.</p></div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="reveal">
+    <p class="section-tag">Why Choose Us</p>
+    <h2 class="section-title">The Best Kirana Store<br>in Muzaffarnagar</h2>
+    <p class="section-sub">We are not just a store. We are a 25-year-old relationship with every household in Muzaffarnagar.</p>
+  </div>
+  <div class="why-grid">
+    <div class="why-card reveal"><span class="why-icon">🤝</span><h3 class="why-title">25+ Years of Trust</h3><p class="why-text">Since 1999, Muzaffarnagar families have trusted us for quality and honest service. Our goodwill is our biggest achievement.</p></div>
+    <div class="why-card reveal"><span class="why-icon">✅</span><h3 class="why-title">Quality Guaranteed</h3><p class="why-text">Every product on our shelf is checked for freshness and authenticity. We never compromise on quality for our customers.</p></div>
+    <div class="why-card reveal"><span class="why-icon">💰</span><h3 class="why-title">Fair & Honest Prices</h3><p class="why-text">We believe in transparent, market-fair pricing. No hidden markups — just the right price for the right product.</p></div>
+    <div class="why-card reveal"><span class="why-icon">📦</span><h3 class="why-title">Wide Product Range</h3><p class="why-text">From everyday groceries to specialty snacks, tea brands and household items — your complete shopping list, one location.</p></div>
+  </div>
+</section>
+
+<!-- BLOG CARDS -->
+<section id="blog">
+  <div class="reveal">
+    <p class="section-tag">Blog & Tips</p>
+    <h2 class="section-title">Helpful Reads for<br>Every Household</h2>
+    <p class="section-sub">Useful guides and tips for smart grocery shopping in Muzaffarnagar — from your trusted neighbourhood store.</p>
+  </div>
+  <div class="blog-grid">
+    <div class="blog-card reveal">
+      <div class="blog-thumb" style="background:#FEF3E8;">🛒</div>
+      <div class="blog-body">
+        <p class="blog-tag">Smart Shopping</p>
+        <h3 class="blog-title">Best General Store in Muzaffarnagar — Why Locals Trust Us</h3>
+        <p class="blog-excerpt">What makes a general store in Muzaffarnagar stand out? We break down what 25 years of service has taught us about quality and trust.</p>
+        <a class="blog-read" onclick="openPost('post1')">Read More →</a>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-thumb" style="background:#F0F8EE;">🌾</div>
+      <div class="blog-body">
+        <p class="blog-tag">Grocery Guide</p>
+        <h3 class="blog-title">Monthly Grocery Shopping Checklist for Families in Muzaffarnagar</h3>
+        <p class="blog-excerpt">A practical checklist of daily essentials every Muzaffarnagar household needs — save time and never miss an item.</p>
+        <a class="blog-read" onclick="openPost('post2')">Read More →</a>
+      </div>
+    </div>
+    <div class="blog-card reveal">
+      <div class="blog-thumb" style="background:#FFF4E6;">🍵</div>
+      <div class="blog-body">
+        <p class="blog-tag">Tea Guide</p>
+        <h3 class="blog-title">Best Tea Brands Available at Kirana Stores in Muzaffarnagar</h3>
+        <p class="blog-excerpt">Chai is a daily ritual. We stock all top tea brands in Muzaffarnagar — here's how to choose the right one for your family.</p>
+        <a class="blog-read" onclick="openPost('post3')">Read More →</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FULL BLOG POST 1 -->
+<div id="post1" class="blog-post-section">
+  <span class="close-post" onclick="closePost('post1')">← Back to Blog</span>
+  <h1 class="blog-post-title">Best General Store in Muzaffarnagar — Why Locals Trust Us Since 1999</h1>
+  <p class="blog-post-meta">📍 Muzaffarnagar, Uttar Pradesh &nbsp;|&nbsp; General Store &nbsp;|&nbsp; 5 min read</p>
+  <div class="blog-post-body">
+    <p>If you have been searching for a trusted <strong>general store in Muzaffarnagar</strong>, you already know how important it is to find a shop that offers quality products at honest prices. In a city growing as fast as Muzaffarnagar, having a reliable kirana store near you makes all the difference for daily household needs.</p>
+
+    <h2>Why a Good Kirana Store Matters in Muzaffarnagar</h2>
+    <p>Muzaffarnagar is a thriving city in Uttar Pradesh where families depend on neighbourhood stores for everyday groceries, snacks, tea, and household essentials. Unlike large supermarkets, a good <strong>kirana store in Muzaffarnagar</strong> understands the local community — knowing what brands families prefer, what products are in demand, and how to deliver service with a personal touch.</p>
+    <p>Since 1999, our <strong>general store in Muzaffarnagar</strong> has done exactly that. We started small, built trust, and grew alongside the families we serve.</p>
+
+    <h2>What Makes Our General Store Different</h2>
+    <h3>✅ 25+ Years of Experience</h3>
+    <p>Starting in 1999, we have weathered market changes, brand shifts, and evolving customer needs. That experience means you always get expert guidance when choosing between products.</p>
+    <h3>✅ Quality Over Quantity</h3>
+    <p>We carefully curate every product on our shelf. Whether it is a popular biscuit brand or a local namkeen, we verify quality before stocking it.</p>
+    <h3>✅ Wide Range of Products</h3>
+    <p>Our <strong>grocery shop in Muzaffarnagar</strong> stocks:</p>
+    <ul>
+      <li>Groceries — atta, rice, pulses, dal, sugar, oil</li>
+      <li>Snacks — biscuits, namkeen, chips</li>
+      <li>Beverages — tea, coffee, cold drinks</li>
+      <li>Daily essentials — soaps, detergents, shampoo, spices</li>
+    </ul>
+    <h3>✅ Honest Pricing</h3>
+    <p>We believe every customer deserves fair prices. At our <strong>general store near Muzaffarnagar</strong>, you will never pay more than the right market price.</p>
+
+    <h2>How to Find the Best General Store Near You in Muzaffarnagar</h2>
+    <p>When looking for a <strong>kirana store near me in Muzaffarnagar</strong>, keep these things in mind: product freshness, variety, pricing transparency, and the shopkeeper's reputation in the area. Our store checks all of these boxes — and 25 years of loyal customers are proof.</p>
+    <p>Visit us today at our store in Muzaffarnagar and experience the difference that trust and quality make.</p>
+  </div>
+</div>
+
+<!-- FULL BLOG POST 2 -->
+<div id="post2" class="blog-post-section">
+  <span class="close-post" onclick="closePost('post2')">← Back to Blog</span>
+  <h1 class="blog-post-title">Monthly Grocery Shopping Checklist for Families in Muzaffarnagar</h1>
+  <p class="blog-post-meta">📍 Muzaffarnagar, Uttar Pradesh &nbsp;|&nbsp; Grocery Guide &nbsp;|&nbsp; 4 min read</p>
+  <div class="blog-post-body">
+    <p>Smart grocery shopping starts with a good checklist. Whether you are a first-time homemaker or a seasoned household manager in Muzaffarnagar, having a monthly grocery list ensures you never run out of essentials. At our <strong>general store in Muzaffarnagar</strong>, we have put together a practical list based on what our customers buy most.</p>
+
+    <h2>The Essential Monthly Grocery List for Muzaffarnagar Households</h2>
+    <h3>🌾 Staples (Ration)</h3>
+    <ul>
+      <li>Atta / Maida — 5–10 kg depending on family size</li>
+      <li>Chawal (Rice) — Basmati or regular as needed</li>
+      <li>Dal — Moong, Masoor, Chana, Arhar</li>
+      <li>Sugar & Namak (Salt)</li>
+      <li>Cooking Oil — Mustard oil or refined oil</li>
+    </ul>
+    <h3>🧂 Spices & Masalas</h3>
+    <ul>
+      <li>Haldi, Lal Mirch, Dhania powder</li>
+      <li>Garam Masala, Jeera, Ajwain</li>
+      <li>Branded masala packs for convenience</li>
+    </ul>
+    <h3>🍵 Beverages</h3>
+    <ul>
+      <li>Tea — Tata Tea, Brooke Bond, or your preferred brand</li>
+      <li>Coffee — Bru or Nescafé</li>
+      <li>Instant drinks and fruit juices for children</li>
+    </ul>
+    <h3>🍪 Snacks & Biscuits</h3>
+    <ul>
+      <li>Parle-G, Marie, Bourbon, or your family's favourite biscuits</li>
+      <li>Namkeen and sev for evening snacks</li>
+      <li>Chips for children</li>
+    </ul>
+    <h3>🧴 Household & Personal Care</h3>
+    <ul>
+      <li>Soaps — bathing and washing</li>
+      <li>Shampoo and hair oil</li>
+      <li>Detergent powder and dishwash</li>
+      <li>Toothpaste and toothbrush</li>
+    </ul>
+
+    <h2>Why Shop at Our General Store in Muzaffarnagar?</h2>
+    <p>All of the items above are available at our <strong>kirana store in Muzaffarnagar</strong>. We stock leading national brands alongside trusted local products. Our store is stocked fresh regularly so you always get the best quality.</p>
+    <p>Save this list, visit our <strong>grocery shop in Muzaffarnagar</strong>, and get your monthly shopping done in one trip!</p>
+  </div>
+</div>
+
+<!-- FULL BLOG POST 3 -->
+<div id="post3" class="blog-post-section">
+  <span class="close-post" onclick="closePost('post3')">← Back to Blog</span>
+  <h1 class="blog-post-title">Best Tea Brands Available at Kirana Stores in Muzaffarnagar</h1>
+  <p class="blog-post-meta">📍 Muzaffarnagar, Uttar Pradesh &nbsp;|&nbsp; Tea Guide &nbsp;|&nbsp; 3 min read</p>
+  <div class="blog-post-body">
+    <p>In Muzaffarnagar, chai is not just a drink — it is a daily ritual. From morning to evening, every household relies on their preferred tea brand. At our <strong>general store in Muzaffarnagar</strong>, we stock a wide range of tea brands so you can always find what you love.</p>
+
+    <h2>Top Tea Brands We Stock at Our Muzaffarnagar Store</h2>
+    <h3>🍵 Tata Tea</h3>
+    <p>One of the most popular tea brands in Uttar Pradesh, Tata Tea Gold and Tata Tea Premium are customer favourites at our <strong>kirana store in Muzaffarnagar</strong>. Strong, aromatic and consistently good.</p>
+    <h3>🍵 Brooke Bond Taj Mahal</h3>
+    <p>Known for its rich flavour, Taj Mahal tea is the choice for families who enjoy a premium chai experience. Available in loose and packet forms at our store.</p>
+    <h3>🍵 Wagh Bakri</h3>
+    <p>A Gujarat-origin brand now loved across UP, Wagh Bakri is gaining popularity in Muzaffarnagar for its distinctive, strong taste.</p>
+    <h3>🍵 Lipton & Red Label</h3>
+    <p>For lighter chai lovers or those who prefer a milder, smoother cup, Lipton Yellow Label and Brooke Bond Red Label are excellent choices available at our <strong>general store near Muzaffarnagar</strong>.</p>
+
+    <h2>How to Choose the Right Tea for Your Family</h2>
+    <ul>
+      <li><strong>Strong chai lovers:</strong> Go for Tata Gold or Wagh Bakri</li>
+      <li><strong>Aromatic preference:</strong> Taj Mahal or Red Label</li>
+      <li><strong>Budget-friendly:</strong> Tata Premium or local loose tea</li>
+      <li><strong>Health-conscious:</strong> Green tea options available on request</li>
+    </ul>
+
+    <h2>Visit Our General Store in Muzaffarnagar for All Tea Brands</h2>
+    <p>You do not need to go to a supermarket for your favourite tea. Our <strong>kirana store in Muzaffarnagar</strong> carries all leading tea brands at the right prices. Visit us and pick up your preferred brand today — we stock fresh every week.</p>
+  </div>
+</div>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-grid">
+    <div class="reveal">
+      <p class="section-tag">Visit Us</p>
+      <h2 class="section-title">Find Our Store<br>in Muzaffarnagar</h2>
+      <p class="section-sub" style="margin-bottom: 36px;">We are open 7 days a week. Come visit us or drop a message — we are always happy to help.</p>
+      <div class="contact-item"><span class="contact-ico">📍</span><div><p class="contact-label">Address</p><p class="contact-val">Your Area, Muzaffarnagar, Uttar Pradesh</p></div></div>
+      <div class="contact-item"><span class="contact-ico">📞</span><div><p class="contact-label">Phone</p><p class="contact-val">+91 XXXXX XXXXX</p></div></div>
+      <div class="contact-item"><span class="contact-ico">🕐</span><div><p class="contact-label">Store Hours</p><p class="contact-val">Monday – Sunday: 7:00 AM – 10:00 PM</p></div></div>
+      <div class="contact-item"><span class="contact-ico">📅</span><div><p class="contact-label">Established</p><p class="contact-val">Since 1999 — 25+ years serving Muzaffarnagar</p></div></div>
+    </div>
+    <div class="reveal">
+      <div class="contact-form">
+        <h3>Send Us a Message</h3>
+        <div class="form-group"><label>Your Name</label><input type="text" placeholder="e.g. Rahul Sharma" /></div>
+        <div class="form-group"><label>Phone Number</label><input type="tel" placeholder="+91 98765 43210" /></div>
+        <div class="form-group"><label>Your Query</label><textarea placeholder="Ask about product availability, timings, or anything else..."></textarea></div>
+        <button class="form-submit">Send Message 📩</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-top">
+    <div class="footer-brand">
+      <span class="nav-logo">🛒 General Store</span>
+      <p>Muzaffarnagar's trusted neighbourhood kirana store since 1999. Quality products, honest prices, and a relationship built over 25 years.</p>
+    </div>
+    <div class="footer-links">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#products">Our Products</a></li>
+        <li><a href="#blog">Blog</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+    <div class="footer-links">
+      <h4>Products</h4>
+      <ul>
+        <li><a href="#products">Groceries</a></li>
+        <li><a href="#products">Biscuits & Snacks</a></li>
+        <li><a href="#products">Tea & Beverages</a></li>
+        <li><a href="#products">Household Items</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p>© 2025 General Store Muzaffarnagar. Trusted since 1999. &nbsp;|&nbsp; <strong style="color:var(--saffron)">general store Muzaffarnagar</strong> &nbsp;|&nbsp; <strong style="color:var(--saffron)">kirana store Muzaffarnagar</strong></p>
+  </div>
+</footer>
+
+<script>
+  // Scroll reveal
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); } });
+  }, { threshold: 0.1 });
+  reveals.forEach(r => observer.observe(r));
+
+  // Blog post open/close
+  function openPost(id) {
+    document.querySelectorAll('.blog-post-section').forEach(p => p.classList.remove('active'));
+    const el = document.getElementById(id);
+    el.classList.add('active');
+    el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }
+  function closePost(id) {
+    document.getElementById(id).classList.remove('active');
+    document.getElementById('blog').scrollIntoView({ behavior: 'smooth' });
+  }
+
+  // Form submit
+  document.querySelector('.form-submit').addEventListener('click', function() {
+    this.textContent = '✅ Message Sent!';
+    this.style.background = '#3D6B35';
+    setTimeout(() => { this.textContent = 'Send Message 📩'; this.style.background = ''; }, 3000);
+  });
+</script>
+</body>
+</html>
